@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Upload de Arquivos — Portfólio</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Upload de Arquivos</h1>
+    <p>Arraste e solte, ou clique para selecionar. Suporta imagens, PDF e TXT (até 10MB por arquivo).</p>
+  </header>
+
+  <main>
+    <form id="upload-form">
+      <input id="file-input" type="file" name="files" multiple hidden />
+      <div id="dropzone" tabindex="0" role="button" aria-label="Área de upload">
+        <div class="icon">⬆️</div>
+        <div>
+          <strong>Solte os arquivos aqui</strong><br/>
+          <span>ou clique para selecionar</span>
+        </div>
+      </div>
+
+      <div id="selected-list"></div>
+
+      <button type="submit" id="send-btn">Enviar</button>
+      <div id="progress" class="hidden">
+        <div id="bar"></div>
+      </div>
+      <div id="status" aria-live="polite"></div>
+    </form>
+
+    <section id="gallery">
+      <h2>Arquivos enviados</h2>
+      <div id="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Feito por José Pedro • Demo de portfólio</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
